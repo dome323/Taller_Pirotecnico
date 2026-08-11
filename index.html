@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sitio informativo de taller pirotécnico: trayectoria, trabajos, galería, seguridad y contacto." />
+  <title>Taller Pirotécnico | Arte, tradición y seguridad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar container">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <span class="brand-mark">✦</span>
+        <span>Taller Pirotécnico</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#videos">Videos</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#contacto" class="btn btn-small">Contacto</a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <p class="eyebrow">TRADICIÓN • CREATIVIDAD • RESPONSABILIDAD</p>
+        <h1>Experiencias visuales que convierten cada celebración en un recuerdo inolvidable.</h1>
+        <p class="hero-text">
+          Presentamos nuestro trabajo, trayectoria y proyectos pirotécnicos con un enfoque profesional,
+          artístico y responsable.
+        </p>
+        <div class="hero-actions">
+          <a href="#galeria" class="btn">Ver nuestros trabajos</a>
+          <a href="#contacto" class="btn btn-outline">Solicitar información</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="hero-card-overlay"></div>
+        <div class="hero-card-content">
+          <span class="chip">Taller pirotécnico</span>
+          <h2>Diseño visual para eventos y celebraciones</h2>
+          <p>Reemplaza esta imagen por una fotografía real de tu taller o de un espectáculo.</p>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="nosotros">
+      <div class="section-heading reveal">
+        <p class="eyebrow">QUIÉNES SOMOS</p>
+        <h2>Historia, experiencia y trabajo responsable</h2>
+        <p>
+          Aquí puedes contar cuándo nació el taller, quiénes lo fundaron, cuántos años de experiencia tienen,
+          qué tipo de eventos atienden y qué hace diferente su trabajo.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card reveal"><strong>+10</strong><span>Años de experiencia</span></article>
+        <article class="stat-card reveal"><strong>+250</strong><span>Eventos realizados</span></article>
+        <article class="stat-card reveal"><strong>100%</strong><span>Compromiso profesional</span></article>
+        <article class="stat-card reveal"><strong>24/7</strong><span>Atención por consulta</span></article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="servicios">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="eyebrow">SERVICIOS</p>
+          <h2>Soluciones para diferentes tipos de celebración</h2>
+          <p>Edita estas tarjetas con los servicios reales que ofrece tu taller.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card reveal">
+            <span class="service-icon">✦</span>
+            <h3>Eventos públicos</h3>
+            <p>Presentaciones visuales para fiestas cantonales, parroquiales y celebraciones comunitarias.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">✦</span>
+            <h3>Eventos privados</h3>
+            <p>Propuestas para bodas, aniversarios, fiestas y celebraciones especiales.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon">✦</span>
+            <h3>Diseños personalizados</h3>
+            <p>Conceptos visuales ajustados al espacio, presupuesto y características de cada evento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="galeria">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GALERÍA</p>
+        <h2>Algunos de nuestros trabajos</h2>
+        <p>Coloca tus fotos dentro de la carpeta <strong>media</strong> y reemplaza los nombres de archivo.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-item reveal" data-full="media/foto1.jpg" aria-label="Abrir foto 1">
+          <img src="media/foto1.jpg" alt="Trabajo pirotécnico 1" onerror="this.src='https://images.unsplash.com/photo-1533230408708-8f9f91d1235a?auto=format&fit=crop&w=900&q=80'">
+          <span>Evento nocturno</span>
+        </button>
+        <button class="gallery-item reveal" data-full="media/foto2.jpg" aria-label="Abrir foto 2">
+          <img src="media/foto2.jpg" alt="Trabajo pirotécnico 2" onerror="this.src='https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=900&q=80'">
+          <span>Celebración especial</span>
+        </button>
+        <button class="gallery-item reveal" data-full="media/foto3.jpg" aria-label="Abrir foto 3">
+          <img src="media/foto3.jpg" alt="Trabajo pirotécnico 3" onerror="this.src='https://images.unsplash.com/photo-1498931299472-f7a63a5a1cfa?auto=format&fit=crop&w=900&q=80'">
+          <span>Presentación visual</span>
+        </button>
+        <button class="gallery-item reveal" data-full="media/foto4.jpg" aria-label="Abrir foto 4">
+          <img src="media/foto4.jpg" alt="Trabajo pirotécnico 4" onerror="this.src='https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80'">
+          <span>Evento masivo</span>
+        </button>
+        <button class="gallery-item reveal" data-full="media/foto5.jpg" aria-label="Abrir foto 5">
+          <img src="media/foto5.jpg" alt="Trabajo pirotécnico 5" onerror="this.src='https://images.unsplash.com/photo-1507501336603-6e31db2be093?auto=format&fit=crop&w=900&q=80'">
+          <span>Fiesta local</span>
+        </button>
+        <button class="gallery-item reveal" data-full="media/foto6.jpg" aria-label="Abrir foto 6">
+          <img src="media/foto6.jpg" alt="Trabajo pirotécnico 6" onerror="this.src='https://images.unsplash.com/photo-1533294160622-d5fece3e0804?auto=format&fit=crop&w=900&q=80'">
+          <span>Proyecto personalizado</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section video-section" id="videos">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="eyebrow">VIDEOS</p>
+          <h2>Mira nuestro trabajo en acción</h2>
+          <p>Puedes colocar archivos MP4 propios o insertar videos de YouTube.</p>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card reveal">
+            <video controls preload="metadata" poster="">
+              <source src="media/video1.mp4" type="video/mp4" />
+              Tu navegador no soporta video HTML5.
+            </video>
+            <div class="video-info"><h3>Video destacado 1</h3><p>Descripción corta del evento.</p></div>
+          </article>
+          <article class="video-card reveal">
+            <video controls preload="metadata" poster="">
+              <source src="media/video2.mp4" type="video/mp4" />
+              Tu navegador no soporta video HTML5.
+            </video>
+            <div class="video-info"><h3>Video destacado 2</h3><p>Descripción corta del evento.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="seguridad">
+      <div class="safety-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SEGURIDAD Y RESPONSABILIDAD</p>
+          <h2>Un trabajo profesional también se demuestra con prevención</h2>
+          <p>
+            Esta sección sirve para explicar que el taller trabaja conforme a la normativa aplicable,
+            utiliza procedimientos de seguridad y cuenta con las autorizaciones que correspondan.
+          </p>
+          <div class="notice">
+            <strong>Importante:</strong> publica únicamente información general y verificable sobre permisos,
+            seguridad y cumplimiento. Evita mostrar procesos sensibles o instrucciones técnicas de fabricación.
+          </div>
+        </div>
+
+        <div class="checklist reveal">
+          <div><span>✓</span><p>Personal capacitado</p></div>
+          <div><span>✓</span><p>Planificación previa del evento</p></div>
+          <div><span>✓</span><p>Evaluación del espacio y condiciones</p></div>
+          <div><span>✓</span><p>Protocolos de prevención</p></div>
+          <div><span>✓</span><p>Información clara al cliente</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">CONTACTO</p>
+          <h2>¿Deseas más información?</h2>
+          <p>Agrega aquí el teléfono, WhatsApp, correo, dirección general del taller y redes sociales.</p>
+          <div class="contact-list">
+            <a href="tel:+593000000000">📞 +593 00 000 0000</a>
+            <a href="mailto:contacto@tallerpirotecnico.com">✉ contacto@tallerpirotecnico.com</a>
+            <span>📍 Ecuador</span>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label>Nombre<input type="text" name="nombre" placeholder="Tu nombre" required /></label>
+          <label>Teléfono<input type="tel" name="telefono" placeholder="Tu número" /></label>
+          <label>Correo<input type="email" name="correo" placeholder="correo@ejemplo.com" required /></label>
+          <label>Mensaje<textarea name="mensaje" rows="5" placeholder="Cuéntanos sobre tu evento" required></textarea></label>
+          <button type="submit" class="btn">Enviar consulta</button>
+          <p class="form-note" id="formNote">Este formulario es demostrativo. Luego se puede conectar a correo, WhatsApp o un servicio de formularios.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Taller Pirotécnico. Todos los derechos reservados.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">×</button>
+    <img id="lightboxImage" src="" alt="Imagen ampliada" />
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/593000000000" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
